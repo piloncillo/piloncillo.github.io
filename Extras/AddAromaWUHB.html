@@ -3,11 +3,11 @@
 <head>
 <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
 <title itemprop="name">Piloncillo para tu Wii U</title>
-<meta property="og:title" content="Piloncillo para tu Wii U" />
-<meta name="twitter:title" content="Piloncillo para tu Wii U" />
-<meta itemprop="name" content="Piloncillo para tu Wii U" />
-<meta name="application-name" content="Piloncillo para tu Wii U" />
-<meta property="og:site_name" content="Piloncillo para tu Wii U" />
+<meta property="og:title" content="Añadir aplicaciones WUHB a Aroma - Piloncillo para tu Wii U" />
+<meta name="twitter:title" content="Añadir aplicaciones WUHB a Aroma - Piloncillo para tu Wii U" />
+<meta itemprop="name" content="Añadir aplicaciones WUHB a Aroma - Piloncillo para tu Wii U" />
+<meta name="application-name" content="Añadir aplicaciones WUHB a Aroma - Piloncillo para tu Wii U" />
+<meta property="og:site_name" content="Añadir aplicaciones WUHB a Aroma - Piloncillo para tu Wii U" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=no" />
 <link rel="icon" href="../Images/favicon.png" />
 <meta itemprop="image" property="og:image" content="../Images/favicon.png" />
@@ -53,9 +53,8 @@
 <li>Saca la tarjeta SD de la Wii U y ponla en tu PC para colocar los archivos.</li>
 <li>Descarga las siguientes aplicaciones:</li>
 <ul>
-<li>Descarga <a target="_blank" href="https://hb-app.store/wiiu/SaveMiiProcessMod">SaveMii /ProcessMod</a>. Permite administrar los archivos de datos guardado de juegos de Wii y de Wii U.</li>
-<li>Descarga <a target="_blank" href="https://hb-app.store/wiiu/wup_installer_gx2_wuhb">WUP Installer GX2</a> (Wii U Public title Installer). Permite instalar juegos y aplicaciones en formato NUS Content cifrado de Wii U (archivos <code>.app</code>, <code>.h3</code>, <code>title.tmd</code>, <code>title.cert</code> y <code>title.tik</code>).</li>
-<li>Descarga <a target="_blank" href="https://github.com/V10lator/NUSspli/releases">NUSspli Aroma</a>. Permite descargar e instalar juegos y aplicaciones en formato NUS Content cifrado de Wii U (archivos <code>.app</code>, <code>.h3</code>, <code>title.tmd</code>, <code>title.cert</code> y <code>title.tik</code>).</li>
+<li>Descarga <a target="_blank" href="https://hb-app.store/wiiu/appstore">Homebrew App Store</a>. Permite buscar y descargar aplicaciones homebrew de Wii U directamente desde la consola.</li>
+<li>Descarga <a target="_blank" href="https://github.com/V10lator/NUSspli/releases">NUSspli Aroma</a>. Permite descargar e instalar juegos en formato <strong class="green">NUS Content cifrado de Wii U</strong> (archivos <code>.app</code>, <code>.h3</code>, <code>title.tmd</code>, <code>title.cert</code> y <code>title.tik</code>) a la memoria interna (NAND) de la consola o a un dispositivo USB formateado por la Wii U. <strong class="oranje">Advertencia:</strong> Se recomienda <ins>descargar unicamente en la tarjeta SD</ins> e instalar en un dispositivo USB formateado por la Wii U, <ins>nunca descargar en la NAND</ins>.</li>
 <ul>
 <li>Únicamente necesitas el archivo <code>NUSspli-1.###-Aroma.zip</code>.</li>
 </ul>
@@ -65,24 +64,17 @@
 <div class="info">Si la PC te pregunta si deseas <strong class="green">reemplazar archivos</strong> selecciona <strong class="green">sí</strong>.</div>
 <div class="tip">En general siempre se combina la carpeta <code>wiiu</code> del archivo <code>.zip</code> que acabas de descargar con la carpeta <code>wiiu</code> que ya tienes en la raíz de la tarjeta SD.</div>
 <div class="info">Ignora los archivos <code>info.json</code> y <code>manifest.install</code>.</div>
+<hr class="c">
 <ul>
-<li>Descomprime el archivo <code>SaveMiiProcessMod.zip</code>.</li>
-<a target="_blank" href="../Images/aroma/savemii_zip.png"><img src="../Images/aroma/savemii_zip.png" class="auto_size_li_li"></a>
-<li>Copia la carpeta <code>wiiu</code> de <code>SaveMiiProcessMod.zip</code> y pégala en la raíz de la tarjeta SD.</li>
-<li>Así debe quedar SaveMii /ProcessMod en la tarjeta SD:</li>
-<a target="_blank" href="../Images/aroma/savemii.png"><img src="../Images/aroma/savemii.png" class="auto_size_li_li"></a>
-<li class="green">Es correcto: <code>sd:/wiiu/apps/SaveMiiProcessMod/savemii.wuhb</code>.</li>
-<li class="red">Es incorrecto: <code>sd:/wiiu/apps/SaveMiiProcessMod/wiiu/apps/SaveMiiProcessMod/savemii.wuhb</code>.</li>
+<li>Descomprime el archivo <code>appstore.zip</code>.</li>
+<a target="_blank" href="../Images/aroma/appstore_zip.png"><img src="../Images/aroma/appstore_zip.png" class="auto_size_li_li"></a>
+<li>Copia la carpeta <code>wiiu</code> de <code>appstore.zip</code> y pégala en la raíz de la tarjeta SD.</li>
+<li>Así debe quedar Homebrew App Store en la tarjeta SD:</li>
+<a target="_blank" href="../Images/aroma/appstore.png"><img src="../Images/aroma/appstore.png" class="auto_size_li_li"></a>
+<li class="green">Es correcto: <code>sd:/wiiu/apps/appstore/appstore.wuhb</code>.</li>
+<li class="red">Es incorrecto: <code>sd:/wiiu/apps/appstore/wiiu/apps/appstore/appstore.wuhb</code>.</li>
 </ul>
-<ul>
-<li>Descomprime el archivo <code>wup_installer_gx2_wuhb.zip</code>.</li>
-<a target="_blank" href="../Images/aroma/wup_installer_gx2_zip.png"><img src="../Images/aroma/wup_installer_gx2_zip.png" class="auto_size_li_li"></a>
-<li>Copia la carpeta <code>wiiu</code> de <code>wup_installer_gx2_wuhb.zip</code> y pégala en la raíz de la tarjeta SD.</li>
-<li>Así debe quedar WUP Installer GX2 en la tarjeta SD:</li>
-<a target="_blank" href="../Images/aroma/wup_installer_gx2.png"><img src="../Images/aroma/wup_installer_gx2.png" class="auto_size_li_li"></a>
-<li class="green">Es correcto: <code>sd:/wiiu/apps/wup_installer_gx2/wup_installer_gx2.wuhb</code>.</li>
-<li class="red">Es incorrecto: <code>sd:/wiiu/apps/wup_installer_gx2_wuhb/wiiu/apps/wup_installer_gx2/wup_installer_gx2.wuhb</code>.</li>
-</ul>
+<hr class="c">
 <ul>
 <li>Descomprime el archivo <code>NUSspli-1.###-Aroma.zip</code>.</li>
 <a target="_blank" href="../Images/aroma/nusspli_zip.png"><img src="../Images/aroma/nusspli_zip.png" class="auto_size_li_li"></a>
@@ -93,6 +85,8 @@
 <li class="red">Es incorrecto: <code>sd:/wiiu/apps/NUSspli-1.###-Aroma/NUSspli.wuhb</code>.</li>
 <li>Extrae la tarjeta SD de forma segura y conecta a la Wii U con la consola apagada.</li>
 </ul>
+<hr class="c">
+<br>
 <p><a href="../HomebrewApps.html">En este enlace puedes encontrar una lista de aplicaciones WUHB útiles.</a></p>
 <div class="bottomnav">
 <a onclick="window.history.back()" class="previous">Regresar</a>
