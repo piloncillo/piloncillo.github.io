@@ -4,7 +4,7 @@ https://piloncillo.github.io/
 
 # Acerca de esta guía
 
-Versión: v8.3 (29 de Noviembre de 2026)
+Versión: v8.4 (3 de Diciembre de 2026)
 
 Esta guía fue hecha por FranAC basado en la guía de Wafel Installer [Wafel Installer](https://wafel.xyz/guide/index.html).
 
